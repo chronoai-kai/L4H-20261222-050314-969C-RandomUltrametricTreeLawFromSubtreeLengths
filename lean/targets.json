@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "e812c8465779f401db5f5dfa10650aef179885f5fe7f482c810452c01580a647",
-      "source": {
-        "revision": "b1d16ff23e792dda5d36f8bd044d6838ed1b9a7c",
-        "path": "README.md",
-        "sha256": "85cbfb9fda925268dafd337bbc84a4a1f8381fc3ee4119dbe1309b16d0736b63",
-        "authors": [
-          "Fangyuan Lin"
-        ],
-        "locator": "Page 3, Section 1 opening, end of the second paragraph just before Section 1.1",
-        "prior_credit": "Steven N. Evans and Daniel Lanoue proved in 2015 that the length law identifies every fixed ultrametric tree, showed for random trees in two classes of combinatorial trees that the law of the length sequence identifies the law of the tree, and asked in Remark 4.2 whether the analogous statement holds for random ultrametric trees, leaving the question open. Fangyuan Lin announces the answer in the opening of Section 1 of the selected edition and proves it as Theorem 5.1(b), allowing the mixing law to vary continuously over branching heights and comparing it with arbitrary random reduced trees."
-      },
       "reading": {
         "en": {
           "statement": "Let $n\\ge 3$. Draw a random reduced tree $T$ with $n$ leaves and positive edge lengths, that is a random finite tree with no vertex of degree two, and then a uniformly random order $Y_1,\\dots,Y_n$ of its leaves, independently of $T$. Suppose that $T$ is ultrametric almost surely. If $T'$ is any random reduced tree with $n$ leaves and positive edge lengths, not assumed to be ultrametric, whose length sequence $(W_2,\\dots,W_n)$ has the same law as the length sequence of $T$, then the isomorphism classes of $T$ and $T'$ have the same law.",
@@ -35,7 +23,43 @@
           "title": "子树长度序列的分布决定随机超度量树的分布",
           "value": "该结果表明，对随机超度量树，无标号子树长度的分布能识别树本身的分布，即使树在连续族中变化；而同一版本的定理 5.7 表明，其他树的混合可以具有相同的分布。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "With three leaves every reduced tree is a star with three edges and the theorem compares laws of such stars; Proposition 5.2 is what excludes a non-ultrametric second law. Orders are injective listings of n leaves, so on trees with exactly n leaves they are the n factorial orders. Lengths of pairs that are not edges do not affect span lengths, isomorphisms or the isomorphism-closed sets.",
+        "correspondence": {
+          "conclusion": "pi and pi prime give the same probability to every measurable set of weighted graphs that is closed under isomorphisms of weighted trees, which is the law of the isomorphism class.",
+          "correspondence": "The random tree T is drawn from pi and the comparison tree from pi prime. The uniform leaf order independent of the tree becomes the fraction of the n factorial orders in recordProb, so recordLaw is the law of the length sequence under the mixture. Almost surely ultrametric becomes an almost everywhere statement for pi only, and among all random reduced trees with n leaves becomes the arbitrary pi prime. Equality of the laws of the isomorphism classes becomes equality on the measurable isomorphism-closed sets, which are exactly the measurable sets of the quotient by isomorphism.",
+          "definitions": "WeightedGraphData is the type of pairs of a vertex count m with a simple graph on Fin m and a length for every unordered pair of vertices, with the disjoint-union measurable structure built from the discrete structure on graphs and the Borel structure on lengths. leafSet, spanLength and spanAfter give the leaves, the length of the smallest subtree containing a vertex set, and the span length of the first k listed leaves. IsReducedWeightedTree requires a tree with no vertex of degree two, positive edge lengths and at least two leaves. IsUltrametricTree requires the ultrametric inequality for the span lengths of pairs of leaves. leafOrders lists the injective maps from Fin n to the leaves, recordVector is the record of span lengths after two to n leaves, and recordProb n T B is the fraction of orders whose record lies in B. recordLaw n pi B integrates recordProb against pi. WeightedTreeIso is a bijection of vertices preserving adjacency and edge lengths, and IsIsoInvariant S says that S is closed under it.",
+          "hypotheses": "n is at least three; pi and pi prime are probability measures concentrated on reduced trees with positive edge lengths and exactly n leaves; pi is concentrated on ultrametric trees; for every Borel set B of records the mixtures recordLaw n pi B and recordLaw n pi prime B agree.",
+          "reviewer": "site-review-l9DcO3aE5dzl2SkhmNpxuDZvCAuh4nh_ghwZ442UgvU",
+          "scope": "Theorem 5.1(b) for every number of leaves at least three, every almost surely ultrametric law of the first tree and every law of the second random reduced tree, with arbitrary continuous mixing over edge lengths.",
+          "source_statement": "Page 3, Section 1 opening, end of the second paragraph just before Section 1.1: the distribution of the whole tree is determined by the distribution of its length sequence"
+        },
+        "dependencies": "Mathlib with file-scope definitions of leaves, span lengths, reduced weighted trees, isomorphisms of weighted trees, ultrametric trees, leaf orders, records, the length law of a weighted graph, the law of the length sequence of a random tree and isomorphism-closed sets of finite weighted graphs.",
+        "domains": "Vertex counts are natural numbers, edge lengths are real numbers, records are real vectors with n minus one coordinates, and random trees are arbitrary probability measures on finite weighted graphs concentrated on reduced trees with n leaves.",
+        "evidence": {
+          "audit_sha256": "4242f6a0a451faf8a92b47c64a4e9948cef51e33af204c9ddad08ae27cc8dc75",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d015c4f2bc4ec013d0344161bfe5e91812711c1d12200278899b3e8b7f1040ae"
+        },
+        "nonvacuity": "The hypotheses hold, for instance, when both laws are the point mass at the star with three leaves and three edges of length one, which is reduced and ultrametric. Distinct laws on isomorphism classes give distinct values on some measurable isomorphism-closed set, so the conclusion is not automatic, and the ultrametric hypothesis matters: by Theorem 5.7(a) two laws with disjoint supports on reduced caterpillars with fourteen leaves and unit edges, which are not ultrametric, share one law of the length sequence.",
+        "preparer": "site-publication-b1d16ff23e792dda5d36f8bd044d6838ed1b9a7c",
+        "reviewer": "site-review-l9DcO3aE5dzl2SkhmNpxuDZvCAuh4nh_ghwZ442UgvU",
+        "source_sha256": "85cbfb9fda925268dafd337bbc84a4a1f8381fc3ee4119dbe1309b16d0736b63",
+        "target_digest": "e812c8465779f401db5f5dfa10650aef179885f5fe7f482c810452c01580a647"
+      },
+      "source": {
+        "authors": [
+          "Fangyuan Lin"
+        ],
+        "locator": "Page 3, Section 1 opening, end of the second paragraph just before Section 1.1",
+        "path": "README.md",
+        "prior_credit": "Steven N. Evans and Daniel Lanoue proved in 2015 that the length law identifies every fixed ultrametric tree, showed for random trees in two classes of combinatorial trees that the law of the length sequence identifies the law of the tree, and asked in Remark 4.2 whether the analogous statement holds for random ultrametric trees, leaving the question open. Fangyuan Lin announces the answer in the opening of Section 1 of the selected edition and proves it as Theorem 5.1(b), allowing the mixing law to vary continuously over branching heights and comparing it with arbitrary random reduced trees.",
+        "revision": "b1d16ff23e792dda5d36f8bd044d6838ed1b9a7c",
+        "sha256": "85cbfb9fda925268dafd337bbc84a4a1f8381fc3ee4119dbe1309b16d0736b63"
+      },
+      "state": "ready",
+      "target_digest": "e812c8465779f401db5f5dfa10650aef179885f5fe7f482c810452c01580a647"
     }
   }
 }
