@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The boundary n equals three is retained. Continuously distributed edge lengths and arbitrary comparator trees are included. No finite mixing support assumption is imposed.",
+      "clause": "source-claim",
+      "conclusion": "Equality of the record laws on all measurable B implies equality of the two measures on all measurable sets invariant under length-preserving weighted tree isomorphism.",
+      "definitions": "The ultrametric condition is the three-point inequality on leaf distances. The law integrates the uniform finite leaf-order kernel over the underlying tree measure.",
+      "dependencies": "The exact Mathlib target compiled at trust zero with Lean 4.35.0, warnings as errors, and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+      "hypotheses": "Both measures are supported almost surely on positively weighted reduced trees with n leaves. Only the first measure is required to have ultrametric realizations.",
+      "nonvacuity": "The Dirac measure at a three-leaf star with three edges each of length one is supported on ultrametric reduced trees and has length record the record two, three.",
+      "quantifiers": "For every natural number n at least three, the target compares two probability measures over arbitrary finite weighted graph data with exactly n leaves almost surely.",
+      "scope_and_credit": "Lin states the claim on page 3 and precisely proves it as Theorem 5.1(b) on pages 19 to 22. Evans and Lanoue Remark 4.2 on page 16 asks the analogous mixture question. The two language statements preserve the scope and prior credit.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d015c4f2bc4ec013d0344161bfe5e91812711c1d12200278899b3e8b7f1040ae",
+  "repository": "lean4human/L4H-20261222-050314-969C-RandomUltrametricTreeLawFromSubtreeLengths",
+  "reviewer_operation": "site-review-l9DcO3aE5dzl2SkhmNpxuDZvCAuh4nh_ghwZ442UgvU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "For every natural number n at least three, the target compares two probability measures over arbitrary finite weighted graph data with exactly n leaves almost surely. The ultrametric condition is the three-point inequality on leaf distances. The law integrates the uniform finite leaf-order kernel over the underlying tree measure. Both measures are supported almost surely on positively weighted reduced trees with n leaves. Only the first measure is required to have ultrametric realizations. Equality of the record laws on all measurable B implies equality of the two measures on all measurable sets invariant under length-preserving weighted tree isomorphism. The boundary n equals three is retained. Continuously distributed edge lengths and arbitrary comparator trees are included. No finite mixing support assumption is imposed. The Dirac measure at a three-leaf star with three edges each of length one is supported on ultrametric reduced trees and has length record the record two, three. The exact Mathlib target compiled at trust zero with Lean 4.35.0, warnings as errors, and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679. Lin states the claim on page 3 and precisely proves it as Theorem 5.1(b) on pages 19 to 22. Evans and Lanoue Remark 4.2 on page 16 asks the analogous mixture question. The two language statements preserve the scope and prior credit.",
+  "source_digest": "85cbfb9fda925268dafd337bbc84a4a1f8381fc3ee4119dbe1309b16d0736b63",
+  "target_id": "proposition"
+}
